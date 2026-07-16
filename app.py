@@ -1,16 +1,10 @@
 from flask import Flask, jsonify
+from flask import Flask
+from routes import user_bp
 
 app = Flask(__name__)
 
-@app.route("/")
-def home():
-   return jsonify({"message": "Hello World!"
-                   })
-@app.route("/about")
-def about():
-    return jsonify({"name": "Sreeja",
-                    "track":"Backend Engineering",
-                    "college":"Haldia Institute of Technology and Management",
-                    })
+app.register_blueprint(user_bp)
+
 if __name__ == "__main__":
     app.run(debug=True)
