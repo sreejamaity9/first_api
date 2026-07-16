@@ -23,7 +23,7 @@ git clone <your-github-repo>
 2. Create .env
 
 ```
-DATABASE_URL=postgresql://postgres:password@db:5432/firstapi
+DATABASE_URL=postgresql://postgres:password@localhost:5432/firstapi
 ```
 
 3. Start Docker
